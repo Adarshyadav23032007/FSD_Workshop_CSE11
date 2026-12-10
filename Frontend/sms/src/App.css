@@ -1,0 +1,152 @@
+.account-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px;
+  color: #262a27;
+  background: #f4f5f3;
+  font-family: "DM Sans", "Avenir Next", sans-serif;
+}
+
+.account-shell {
+  width: min(100%, 390px);
+}
+
+.account-brand {
+  margin-bottom: 18px;
+  color: #202124;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.account-card {
+  padding: 28px;
+  border: 1px solid #e0e3df;
+  border-radius: 7px;
+  background: #fff;
+}
+
+.account-card h1 {
+  margin: 0;
+  color: #262a27;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.25;
+}
+
+.account-description {
+  margin: 7px 0 20px;
+  color: #757b76;
+  font-size: 13px;
+}
+
+.account-mode-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e4e6e3;
+}
+
+.account-mode-switch button {
+  padding: 10px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: #737a75;
+  background: transparent;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.account-mode-switch button.active {
+  border-bottom-color: #ef5b35;
+  color: #282d29;
+  font-weight: 600;
+}
+
+.account-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.account-form label {
+  margin: 0 0 6px;
+  color: #373d39;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.account-form input {
+  width: 100%;
+  height: 42px;
+  margin-bottom: 15px;
+  padding: 0 11px;
+  border: 1px solid #dfe2df;
+  border-radius: 4px;
+  color: #292e2b;
+  background: #fff;
+  font: inherit;
+  font-size: 13px;
+}
+
+.account-form input::placeholder {
+  color: #9ba19c;
+}
+
+.account-form input:focus {
+  border-color: #e98062;
+  outline: 3px solid #ef5b3520;
+}
+
+.account-submit {
+  min-height: 42px;
+  margin-top: 2px;
+  border: 1px solid #ef5b35;
+  border-radius: 4px;
+  color: #fff;
+  background: #ef5b35;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.account-submit:hover {
+  background: #dc4f2d;
+}
+
+.account-feedback {
+  margin: 12px 0 0;
+  color: #47785c;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.account-back {
+  display: block;
+  margin: 18px auto 0;
+  padding: 5px;
+  border: 0;
+  color: #666e68;
+  background: transparent;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.account-back:hover {
+  color: #d94f2e;
+  text-decoration: underline;
+}
+
+@media (max-width: 420px) {
+  .account-page {
+    padding: 18px;
+  }
+
+  .account-card {
+    padding: 23px 20px;
+  }
+}

@@ -10,5 +10,5 @@ myEmmiter.on("exit", (student) => {
 console.log(`class finished by ${student}`);
 
 });
-myEmmiter.emit("greet","Adarsh");
-myEmmiter.emit("exit","Adarsh");
+myEmmiter.emit("greet","Abhyudai");
+myEmmiter.emit("exit","Abhyudai");
