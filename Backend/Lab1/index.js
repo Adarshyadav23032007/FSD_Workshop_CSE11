@@ -11,4 +11,4 @@ console.log(`class finished by ${student}`);
 
 });
 myEmmiter.emit(" greet "," Adarsh");
-myEmmiter.emit(" exit ","Adarsh");
+myEmmiter.emit(" exit "," Adarsh");
